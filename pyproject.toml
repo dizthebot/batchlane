@@ -1,6 +1,6 @@
 [project]
 name = "batchlane"
-description = "Submit async batch jobs to any LLM provider's discount lane, or refuse honestly"
+description = "Submit LLM batch jobs to eight providers' batch APIs through one Python interface, answers back in input order"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -9,9 +9,11 @@ requires-python = ">=3.13"
 version = "0.2.0"
 keywords = ["llm", "batch", "inference", "litellm", "groq", "gemini", "mistral"]
 classifiers = [
+    "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
     "Programming Language :: Python :: 3",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 dependencies = [
     # The only reason to depend on litellm: its per-provider request/response
@@ -35,6 +37,8 @@ serve = ["fastapi>=0.115", "uvicorn>=0.30", "python-multipart>=0.0.9"]
 Homepage = "https://github.com/gojiplus/batchlane"
 Repository = "https://github.com/gojiplus/batchlane"
 "Bug Tracker" = "https://github.com/gojiplus/batchlane/issues"
+Documentation = "https://gojiplus.github.io/batchlane/"
+Changelog = "https://github.com/gojiplus/batchlane/blob/main/CHANGELOG.md"
 
 [project.scripts]
 batchlane = "batchlane.cli:main"
